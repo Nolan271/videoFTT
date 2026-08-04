@@ -1,0 +1,12 @@
+# ── 临时文件 ──
+*.part
+*.ytdl
+*-Frag*
+
+# ── Python ──
+__pycache__/
+*.pyc
+
+# ── 系统 ──
+.DS_Store
+Thumbs.db
